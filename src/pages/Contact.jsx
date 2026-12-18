@@ -23,6 +23,8 @@ export default function Contact() {
           <dt>{t("Téléphone")}</dt>
           <dd>
             <a href={`tel:${TEL}`}>+261 34 85 009 82</a>
+            <a href={`tel:${TEL}`}>+26 dfhdufhzldh</a>
+            
           </dd>
           <dt>WhatsApp</dt>
           <dd>
