@@ -36,6 +36,8 @@ const EN = {
   "Durée, itinéraire jour par jour, prestations et photos : à compléter par l’agence.": "Duration, daily itinerary, services and photos: to be completed by the agency.",
   "Demander un devis": "Request a quote",
   "Devis": "Quote",
+  "Trajet": "Route",
+  "Des trajets bien organisés, des vues panoramiques et des étapes pensées pour vous faire vivre Madagascar en toute sérénité.": "Well-organized routes, panoramic views and thoughtfully planned stops to help you experience Madagascar with peace of mind.",
   "Parlez-nous de votre voyage": "Tell us about your trip",
   "Réponse en français ou en anglais.": "We reply in French or English.",
   "Nom": "Name",

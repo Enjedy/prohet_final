@@ -13,17 +13,19 @@ export const THEMES = [
 
 // Classement par thème et région à valider par l’agence
 export const CIRCUITS = [
-  ["La RN7 authentique", "Nature et découverte", "Sud"],
-  ["Trekking le long de la RN7", "Trekking", "Sud"],
-  ["Descente de la Tsiribihina", "Aventure", "Ouest"],
-  ["Descente de la Manambolo", "Aventure", "Ouest"],
-  ["Andasibe, au plus près de la nature", "Nature et découverte", "Est"],
-  ["L’Est verdoyant", "Nature et découverte", "Est"],
-  ["Ampefy, terre de volcans", "Nature et découverte", "Centre"],
-  ["Antananarivo, la ville des Mille", "Transit à Antananarivo", "Centre"],
-  ["Est et Nord de Madagascar", "Balnéaire et baleines", "Nord"],
-  ["Voyage photo à Madagascar", "Circuits spécialisés", "Ouest"],
+  ["La RN7 authentique", "Nature et découverte", "Sud", "Antananarivo → Antsirabe → Fianarantsoa → Tuléar"],
+  ["Trekking le long de la RN7", "Trekking", "Sud", "Antsirabe → Ranomafana → Andringitra → Isalo"],
+  ["Descente de la Tsiribihina", "Aventure", "Ouest", "Miandrivazo → Descente Tsiribihina → Morondava"],
+  ["Descente de la Manambolo", "Aventure", "Ouest", "Morondava → Bekopaka → Gorges de la Manambolo"],
+  ["Andasibe, au plus près de la nature", "Nature et découverte", "Est", "Antananarivo → Andasibe-Mantadia → Antananarivo"],
+  ["L’Est verdoyant", "Nature et découverte", "Est", "Antananarivo → Andasibe → Tamatave → Canal des Pangalanes"],
+  ["Ampefy, terre de volcans", "Nature et découverte", "Centre", "Antananarivo → Ampefy → Geysers d’Analavory"],
+  ["Antananarivo, la ville des Mille", "Transit à Antananarivo", "Centre", "Visite d’Antananarivo et environs"],
+  ["Est et Nord de Madagascar", "Balnéaire et baleines", "Nord", "Tamatave → Île Sainte-Marie → Côte Nord"],
+  ["Voyage photo à Madagascar", "Circuits spécialisés", "Ouest", "Hauts plateaux → Ouest → Baobabs → Côte"],
 ];
+
+export const CIRCUIT_DESC = "Des trajets bien organisés, des vues panoramiques et des étapes pensées pour vous faire vivre Madagascar en toute sérénité.";
 
 export const CARS = [
   ["Peugeot 406", "Voiture légère", 5, "Toutes options"],
